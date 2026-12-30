@@ -140,8 +140,6 @@ also_copy = [
 ]
 pytest_add_cli_args = ["--no-cov", "-p", "no:cacheprovider"]
 
-[tool.lexdrift.nouns]
-
 # What ruff's docstring rules do not check: arguments in the signature's order, no type
 # in a docstring (the annotation is the only one), summary-only docstrings checked too.
 # Run with `uvx` (just lint), as in avenir-mcp.
